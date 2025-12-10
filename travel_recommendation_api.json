@@ -1,0 +1,64 @@
+{
+  "beaches": [
+    {
+      "name": "White Sand Beach",
+      "imageUrl": "images/beach1.jpg",
+      "description": "A beautiful white sand beach with crystal clear water. Perfect for swimming and relaxation."
+    },
+    {
+      "name": "Golden Coast Beach",
+      "imageUrl": "images/beach2.jpg",
+      "description": "A golden beach perfect for sunset views and beach activities."
+    }
+  ],
+  "temples": [
+    {
+      "name": "Ancient Heritage Temple",
+      "imageUrl": "images/temple1.jpg",
+      "description": "A peaceful ancient temple surrounded by nature. A spiritual sanctuary for meditation and reflection."
+    },
+    {
+      "name": "Golden Shrine Temple",
+      "imageUrl": "images/temple2.jpg",
+      "description": "A famous temple known for its spiritual beauty and intricate architecture."
+    }
+  ],
+  "countries": [
+    {
+      "name": "India",
+      "timezone": "Asia/Kolkata",
+      "imageUrl": "images/india1.jpg",
+      "description": "India is known for its culture, food, and heritage.",
+      "places": [
+        {
+          "name": "Taj Mahal",
+          "imageUrl": "images/taj_mahal.jpg",
+          "description": "The Taj Mahal is an iconic mausoleum and UNESCO World Heritage Site in Agra."
+        },
+        {
+          "name": "Kerala Backwaters",
+          "imageUrl": "images/kerala.jpg",
+          "description": "Scenic backwaters in Kerala offering boat rides and stunning natural beauty."
+        }
+      ]
+    },
+    {
+      "name": "Japan",
+      "timezone": "Asia/Tokyo",
+      "imageUrl": "images/japan1.jpg",
+      "description": "Japan is famous for technology, cherry blossoms, and temples.",
+      "places": [
+        {
+          "name": "Mount Fuji",
+          "imageUrl": "images/fuji.jpg",
+          "description": "An iconic snow-capped volcano and UNESCO World Heritage site."
+        },
+        {
+          "name": "Kyoto Temples",
+          "imageUrl": "images/kyoto.jpg",
+          "description": "Ancient temples and traditional wooden houses in the cultural heart of Japan."
+        }
+      ]
+    }
+  ]
+}

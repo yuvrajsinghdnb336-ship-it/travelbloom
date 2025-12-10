@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelBloom - Your Travel Recommendation Guide</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <div class="logo">🌍 TravelBloom</div>
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="contact.html" class="nav-link">Contact Us</a>
+
+        <input type="text" id="searchInput" placeholder="Search: beach / temple / India / Japan" class="search-input">
+        <button onclick="search()" class="search-btn">Search</button>
+        <button onclick="clearResults()" class="reset-btn">Reset</button>
+    </nav>
+
+    <!-- HOME PAGE HERO SECTION -->
+    <section class="home">
+        <div class="hero-content">
+            <h1>Explore The World With TravelBloom</h1>
+            <p>Find the best places based on your interests. Beaches, temples, or countries — we recommend it all.</p>
+            <p class="subtitle">Discover hidden gems, cultural wonders, and scenic beaches across the globe.</p>
+        </div>
+    </section>
+
+    <!-- SOCIAL MEDIA SECTION -->
+    <section class="social-section">
+        <h2>Follow Us</h2>
+        <div class="social-icons">
+            <a href="#" class="social-icon">📘</a>
+            <a href="#" class="social-icon">🐦</a>
+            <a href="#" class="social-icon">📷</a>
+            <a href="#" class="social-icon">▶️</a>
+        </div>
+    </section>
+
+    <!-- SEARCH RESULTS SECTION -->
+    <section id="results"></section>
+
+    <footer>
+        <p>&copy; 2025 TravelBloom. All rights reserved. | Explore the world with us!</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

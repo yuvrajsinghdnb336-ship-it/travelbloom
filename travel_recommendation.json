@@ -1,0 +1,62 @@
+{
+  "beaches": [
+    {
+      "name": "Bondi Beach",
+      "description": "A world-famous beach in Australia.",
+      "imageUrl": "images/beach1.jpg"
+    },
+    {
+      "name": "Miami Beach",
+      "description": "A vibrant sunny beach in the USA.",
+      "imageUrl": "images/beach2.jpg"
+    }
+  ],
+
+  "temples": [
+    {
+      "name": "Golden Temple",
+      "description": "A holy Sikh temple in Amritsar, India.",
+      "imageUrl": "images/temple1.jpg"
+    },
+    {
+      "name": "Angkor Wat",
+      "description": "The largest temple complex in Cambodia.",
+      "imageUrl": "images/temple2.jpg"
+    }
+  ],
+
+  "countries": [
+    {
+      "name": "India",
+      "timezone": "Asia/Kolkata",
+      "places": [
+        {
+          "name": "Taj Mahal",
+          "description": "A wonder of the world located in Agra.",
+          "imageUrl": "images/india1.jpg"
+        },
+        {
+          "name": "Goa Beach",
+          "description": "A famous tourist destination for beaches.",
+          "imageUrl": "images/india2.jpg"
+        }
+      ]
+    },
+    {
+      "name": "USA",
+      "timezone": "America/New_York",
+      "places": [
+        {
+          "name": "Statue of Liberty",
+          "description": "Historic landmark in New York City.",
+          "imageUrl": "images/usa1.jpg"
+        },
+        {
+          "name": "Grand Canyon",
+          "description": "A majestic natural wonder.",
+          "imageUrl": "images/usa2.jpg"
+        }
+      ]
+    }
+  ]
+}
